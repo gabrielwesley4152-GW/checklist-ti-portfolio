@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="960" height="500" rx="14" fill="#0b1120"/>
+
+  <text x="32" y="46" fill="#e2e8f0" font-size="22" font-weight="700">Checklist Diário de TI</text>
+  <text x="32" y="70" fill="#94a3b8" font-size="14">O servidor dentro da rede testa os equipamentos sozinho; o técnico confere só o que precisa de olho humano.</text>
+
+  <!-- Técnico -->
+  <rect x="32" y="120" width="200" height="90" rx="10" fill="#111a2e" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="132" y="152" fill="#e2e8f0" font-size="16" font-weight="600" text-anchor="middle">Técnico de TI</text>
+  <text x="132" y="176" fill="#94a3b8" font-size="13" text-anchor="middle">navegador ou app de PC</text>
+  <text x="132" y="195" fill="#94a3b8" font-size="13" text-anchor="middle">(PWA / Edge --app)</text>
+
+  <!-- Servidor -->
+  <rect x="280" y="100" width="300" height="300" rx="12" fill="#0f172a" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="430" y="128" fill="#93c5fd" font-size="14" font-weight="600" text-anchor="middle">Apache + PHP 8 · rede interna</text>
+
+  <rect x="296" y="146" width="268" height="44" rx="8" fill="#111a2e" stroke="#1e2a44"/>
+  <text x="430" y="173" fill="#e2e8f0" font-size="14" text-anchor="middle">Tela Hoje · KPIs, filtros e cartões</text>
+
+  <rect x="296" y="204" width="268" height="44" rx="8" fill="#111a2e" stroke="#1e2a44"/>
+  <text x="430" y="231" fill="#e2e8f0" font-size="14" text-anchor="middle">API · testes em paralelo</text>
+
+  <rect x="296" y="262" width="268" height="44" rx="8" fill="#111a2e" stroke="#1e2a44"/>
+  <text x="430" y="289" fill="#e2e8f0" font-size="14" text-anchor="middle">Acesso remoto · .rdp assinado</text>
+
+  <rect x="296" y="330" width="268" height="54" rx="8" fill="#111a2e" stroke="#22d3ee" stroke-dasharray="4 3"/>
+  <text x="430" y="353" fill="#67e8f9" font-size="14" font-weight="600" text-anchor="middle">SQLite (WAL)</text>
+  <text x="430" y="372" fill="#94a3b8" font-size="12" text-anchor="middle">cadastro e histórico de cada dia</text>
+
+  <line x1="232" y1="165" x2="294" y2="168" stroke="#64748b" stroke-width="2" marker-end="url(#seta)"/>
+
+  <!-- Equipamentos -->
+  <g font-size="13" fill="#e2e8f0">
+    <rect x="720" y="110" width="208" height="44" rx="8" fill="#111a2e" stroke="#1e2a44"/>
+    <text x="824" y="137" text-anchor="middle">Servidores (AD, arquivos…)</text>
+    <rect x="720" y="168" width="208" height="44" rx="8" fill="#111a2e" stroke="#1e2a44"/>
+    <text x="824" y="195" text-anchor="middle">NVR / DVR · porta 37777</text>
+    <rect x="720" y="226" width="208" height="44" rx="8" fill="#111a2e" stroke="#1e2a44"/>
+    <text x="824" y="253" text-anchor="middle">TVs das câmeras · VNC 5900</text>
+    <rect x="720" y="284" width="208" height="44" rx="8" fill="#111a2e" stroke="#1e2a44"/>
+    <text x="824" y="311" text-anchor="middle">Links de internet</text>
+    <rect x="720" y="342" width="208" height="44" rx="8" fill="#111a2e" stroke="#1e2a44"/>
+    <text x="824" y="369" text-anchor="middle">Sistemas web</text>
+  </g>
+  <g stroke="#64748b" stroke-width="2" fill="none">
+    <line x1="564" y1="226" x2="690" y2="226"/>
+    <line x1="690" y1="132" x2="690" y2="364"/>
+    <line x1="690" y1="132" x2="716" y2="132" marker-end="url(#seta)"/>
+    <line x1="690" y1="190" x2="716" y2="190" marker-end="url(#seta)"/>
+    <line x1="690" y1="248" x2="716" y2="248" marker-end="url(#seta)"/>
+    <line x1="690" y1="306" x2="716" y2="306" marker-end="url(#seta)"/>
+    <line x1="690" y1="364" x2="716" y2="364" marker-end="url(#seta)"/>
+  </g>
+  <text x="627" y="262" fill="#fbbf24" font-size="12" font-weight="600" text-anchor="middle">Ping</text>
+  <text x="627" y="279" fill="#fbbf24" font-size="12" font-weight="600" text-anchor="middle">Porta TCP</text>
+  <text x="627" y="296" fill="#fbbf24" font-size="12" font-weight="600" text-anchor="middle">HTTP</text>
+
+  <!-- Atalhos de acesso -->
+  <path d="M296,284 L132,284 L132,214" stroke="#a78bfa" stroke-width="2" fill="none" stroke-dasharray="5 4" marker-end="url(#seta)"/>
+  <text x="40" y="316" fill="#c4b5fd" font-size="12">Atalhos em cada equipamento:</text>
+  <text x="40" y="334" fill="#94a3b8" font-size="12">RDP (.rdp assinado) · WinSCP (sftp://)</text>
+  <text x="40" y="352" fill="#94a3b8" font-size="12">TightVNC (vnc://) · página web</text>
+  <text x="40" y="370" fill="#94a3b8" font-size="12">Senhas ficam só no Windows.</text>
+
+  <!-- Legenda -->
+  <g font-size="13" fill="#cbd5e1">
+    <circle cx="40" cy="452" r="7" fill="#22c55e"/><text x="54" y="457">OK</text>
+    <circle cx="110" cy="452" r="7" fill="#ef4444"/><text x="124" y="457">Falha</text>
+    <circle cx="190" cy="452" r="7" fill="#f59e0b"/><text x="204" y="457">Pendente</text>
+    <circle cx="290" cy="452" r="7" fill="#64748b"/><text x="304" y="457">N/A</text>
+    <text x="370" y="457" fill="#94a3b8">Testes automáticos na 1ª abertura do dia · itens manuais com observação</text>
+  </g>
+</svg>

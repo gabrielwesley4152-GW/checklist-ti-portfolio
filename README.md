@@ -4,6 +4,8 @@ Painel web para a rotina diária da equipe de TI: em vez de uma planilha que alg
 
 > Este projeto foi desenvolvido para uso real no departamento de TI de uma empresa. Nesta versão pública, IPs, nomes de servidores e sistemas internos foram trocados por exemplos genéricos, e o banco de dados não está incluído.
 
+![Diagrama: como o Checklist Diário de TI funciona](docs/diagrama.svg)
+
 ## O problema
 
 A conferência diária era feita "no olho": abrir cada servidor, pingar cada gravador, lembrar de quais TVs mostram as câmeras. Quando algo caía, ninguém sabia desde quando, e não havia histórico do que foi verificado.
