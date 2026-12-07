@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-date_default_timezone_set('America/Maceio');
+date_default_timezone_set('America/Sao_Paulo');
 
 const DB_PATH = __DIR__ . '/../data/checklist.sqlite';
 
