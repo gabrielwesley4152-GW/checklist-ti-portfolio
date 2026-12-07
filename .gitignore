@@ -1,0 +1,10 @@
+# Banco real e arquivos gerados em produção — nunca versionar
+data/*
+!data/.htaccess
+
+# Arquivos de sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
